@@ -113,7 +113,3 @@ The Linear Regression model is evaluated using:
 - R² Score
 
 The evaluation results are generated during model training.
-
-## 🌐 Project Links
-
-- **GitHub Repository:** D Pranay reddy
